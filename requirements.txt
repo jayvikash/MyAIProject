@@ -1,0 +1,8 @@
+streamlit
+transformers
+accelerate
+sentencepiece
+faiss-cpu
+sentence-transformers
+python-dotenv
+pandas
